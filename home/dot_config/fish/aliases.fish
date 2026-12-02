@@ -205,7 +205,7 @@
       abbr -ag br brew
       abbr -ag brc brew cleanup
       abbr -ag brc! 'brew autoremove && brew cleanup'
-      abbr -ag brd brew desc --eval-all
+      abbr -ag brd brew desc
       abbr -ag bri brew install
       abbr -ag brls brew list
       abbr -ag brs brew search
